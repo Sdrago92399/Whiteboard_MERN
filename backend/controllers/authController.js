@@ -6,6 +6,8 @@ dotenv.config();
 
 const JWT_SECRET = process.env.JWT_SECRET;
 
+// TODO: implement guest access
+
 exports.signup = async (req, res) => {
   try {
     const { username, email, password } = req.body;

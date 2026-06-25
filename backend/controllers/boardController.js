@@ -1,5 +1,7 @@
 const Whiteboard = require("../models/Board");
 
+// TODO: implement board ownership and access management
+
 // Create a new whiteboard
 exports.newBoard = async (req, res) => {
   const { name } = req.body;

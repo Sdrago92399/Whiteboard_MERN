@@ -16,8 +16,8 @@ connectDB();
 const app = express();
 
 app.use(express.json());
-app.use(logger);
-//app.use(apiLimiter);
+if (process.env.ENABLE_LOGGER == "true") app.use(logger);
+app.use(apiLimiter);
 app.use(cors());
 
 app.use('/api/auth', authRoutes);

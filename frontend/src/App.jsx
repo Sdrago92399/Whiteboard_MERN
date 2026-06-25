@@ -39,6 +39,7 @@ const App = () => {
     }
   }, [auth.user]);
 
+  // TODO: turn login and register sections into popups with buttons on navbar instead of separate pages 
   if (user) {
     return (
       <>
@@ -51,6 +52,8 @@ const App = () => {
       </>
     );
   }
+
+  // TODO: implement proper routing 
 
   return (
     <>
